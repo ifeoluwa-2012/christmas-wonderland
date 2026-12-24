@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>A Christmas Wonderland</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sevillana&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#wishes">Wishes</a></li>
+          <li><a href="#gifts">Gifts</a></li>
+          <li><a href="#ideas">Ideas</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#fun-facts">Fun Facts</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+     <section id="home">
+       <img src="https://cdn.pixabay.com/photo/2026/12/11/16/30/16-30-00-774_1280.jpg" alt="snowman"/>
+      <p class="sevillana-regular">Season of Joy</p>
+      <h1>Merry Christmas</h1>
+      <p class="sevillana-regular">Season's greetimgs to y'all. I wanted to spread the joy of Christmas using this webpage and I hope y'all have a wonderful season. Remember that Christ is the reason for the season.</p>
+      <img src="https://images.unsplash.com/photo-1765127585995-153d3b278b1c?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Decorated Christmas tree">
+      <button id="btn1"><a href="#wishes">Send a Christmas Wish</a></button>
+       <p id="greeting"></p>
+       <input type="text" placeholder="Your Name" id="name1"/>
+       <button id="btn2">Personalise My Wish</button>
+       <p id= "message"></p>
+     </section>
+      <section id="about">
+        <h2>A Season of Giving</h2>
+        <p class="sevillana-regular">As we celebrate the birth of Jesus , we should show love to others around us because this season is all about giving just as God gave us His only begotten Son Jesus to save us all. So step out today and share that love, faith, gospel and even other things. Don't be a Grinch this Season.</p>
+        <img src="https://images.unsplash.com/photo-1511923380319-efa054b38d07?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="The Saviour's Birth"/>
+      </section>
+      <section id="wishes">
+        <h2>Spread the Christmas Joy</h2>
+        <button id="revealBtn">Reveal wish</button>
+        <p id="christmasWish"></p>
+        
+        <form>
+          <label for="sender">Who is sending the wish?</label>
+          <input type="text" placeholder="Ife" id="sender" required/><br>
+          <label for="receiver">Who is receiving it?</label>
+          <input type="text" placeholder="My bestie:Oyin" id="receiver" required/>
+          <select>
+            <option>Heartfelt Christmas Wish</option>
+            <option>Funny Christmas Wish</option>
+            <option>Religious Christmas Wish</option>
+            <option>Sweet and Short Christmas Wish</option>
+          </select>
+          <button type="submit">Send Wish</button>
+        </form>
+      </section>
+      <section id="gifts">
+        <div class="wish-card">
+        <h3>Joy</h3>
+        <button class="wish-card-btn">Open Wish</button>
+        <p class="wish-card-message"></p>
+      </div>
+      <div class="wish-card">
+        <h3>Peace</h3>
+        <button class="wish-card-btn">Open Wish</button>
+        <p class="wish-card-message"></p>
+      </div>
+      <div class="wish-card">
+        <h3>Love</h3>
+        <button id="wish-card-btn">Open Wish</button>
+        <p id="wish-card-message"></p>
+      </div>
+      <audio controls>
+  <source src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Keller_Christmas_Fantasia.ogg" type="audio/ogg">
+</audio>
+
+<p class="audio-credit">
+  Music: Keller Christmas Fantasia by Bernd Krueger.
+  <a href="https://commons.wikimedia.org/wiki/File:Keller_Christmas_Fantasia.ogg" target="_blank">
+    Source
+  </a> |
+  <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en" target="_blank">
+    CC BY-SA 2.0 Germany
+  </a>
+</p>
+      </section>
+      <section id="ideas">
+        <h3>Ideas to celebrate your Christmas</h3>
+        <ol>
+          <li>Go out with friends and family</li>
+          <li>Listen to your favourite Christmas carols</li>
+          <li>Prepare a sumptuos meal with your family</li>
+          <li>Share your love with others around you</li>
+          <li>Take pictures in your best Christmas outfits</li>
+          <li>Spend time with those you love most</li>
+        </ol>
+        
+      </section>
+      
+<section id="gallery">
+  <h2>Christmas Memories</h2>
+
+  <p>
+    A collection of beautiful moments,
+    joy and Christmas magic.
+  </p>
+
+  <div class="gallery-container">
+     <div class="gallery-item">
+        <img src="https://cdn.pixabay.com/photo/2019/12/14/22/59/christmas-4695973_1280.jpg" alt="Christmas tree">
+        <h3>Christmas Trees</h3>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://cdn.pixabay.com/photo/2023/11/11/19/58/whisky-8381774_1280.jpg" alt="Family celebration">
+        <h3>Family Moments</h3>
+      </div>
+
+    <div class="gallery-item">
+      <img src="https://cdn.pixabay.com/photo/2020/12/08/17/08/gifts-5815004_1280.jpg" alt="Christmas presents">
+      <h3>Christmas Gifts</h3>
+    </div>
+
+       <div class="gallery-item">
+        <img src="https://cdn.pixabay.com/photo/2017/11/04/17/26/christmas-cookies-2918172_1280.jpg" alt="Christmas treats">
+        <h3>Festive Treats</h3>
+      </div>
+
+       <div class="gallery-item">
+        <img src="https://cdn.pixabay.com/photo/2017/12/17/10/52/human-3024013_1280.jpg" alt="Nativity scene">
+        <h3>Reason for the Season</h3>
+       </div>
+
+       <div class="gallery-item">
+        <img src="https://cdn.pixabay.com/photo/2026/11/29/06/47/06-47-51-379_1280.jpg" alt="Christmas carols">
+        <h3>Christmas Carols</h3>
+       </div>
+
+       <div class="gallery-item">
+          <img src="https://cdn.pixabay.com/photo/2017/12/16/22/08/christmas-3023415_1280.jpg" alt="Christmas decorations">
+          <h3>Decorations</h3>
+       </div>
+
+      <div class="gallery-item">
+        <img src="https://cdn.pixabay.com/photo/2015/11/17/14/06/hot-chocolate-1047608_1280.jpg" alt="Christmas drinks">
+        <h3>Christmas Drinks</h3>
+       </div>
+
+       <div class="gallery-item">
+         <img src="https://cdn.pixabay.com/photo/2017/11/14/00/57/christmas-2947257_1280.jpg" alt="Christmas surprises">
+         <h3>Christmas Surprises</h3>
+       </div>
+
+      </div>
+     </section>
+     <section id="fun-facts">
+       <h2>Did you know- Christmas Edition!</h2>
+       <ol>
+         <li>The first commercial Christmas card was produced in England in 1843 by Sir Henry Cole.</li>
+         <li>Iceland celebrates a tradition called Jólabókaflóð, where people exchange books around Christmas Eve.</li>
+         <li>It represents the Star of Bethlehem, which guided the Wise Men in the biblical account.</li>
+         <li>Santa's story is partly inspired by Saint Nicholas, a Christian bishop who lived centuries ago.</li>
+         <li>Before electric Christmas lights, people decorated trees with candles. This required considerable care.</li>
+         <li>Mariah Carey's All I Want for Christmas Is You was released in 1994 and became a recurring holiday hit.</li>
+         <li>Holly berries can be harmful if eaten!
+They are decorative, but should never be treated as food.</li>
+         <li>Silent Night was first performed in 1818.
+The famous carol was first performed in Austria on Christmas Eve.</li>
+         <li>The Philippines has a giant lantern festival!
+San Fernando hosts a famous Giant Lantern Festival featuring enormous illuminated Christmas lanterns.</li>
+         <li> A Christmas story helped shape modern Christmas!
+Charles Dickens' A Christmas Carol helped popularise ideas of Christmas generosity and family togetherness.</li>
+       </ol>
+     </section>
+
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
