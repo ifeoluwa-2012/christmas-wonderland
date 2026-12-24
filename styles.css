@@ -1,0 +1,116 @@
+header {
+  border: 2px solid gold;
+}
+body {
+  background-color: #12372A;
+  color: #FFF5E1;
+  font-family: Arial, sans-serif;
+  line-height: 20px;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  }
+  .sevillana-regular {
+  font-family: "Sevillana", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 35px;
+  color: #8F1D2C;
+  margin-bottom: 12px;
+  padding: 5px;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin: auto;
+  padding: 5px;
+  }
+a {
+  text-decoration: none;
+  color: gold;
+  font-size: 1em;
+  font-weight: bold;
+  }
+a:hover {
+  color: red;
+  }
+#home {
+  text-align: left;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: center;
+  }
+#home p {
+  text-align: left;
+  }
+#btn1 {
+  background-color: red;
+  border-radius: 5px;
+  border: 2px solid gold;
+  color: green;
+  padding: 2px;
+  }
+#btn1:hover {
+  background-color: midnightblue;
+  }
+section {
+  border-bottom: 2px dashed gold;
+  padding: 10px;
+  margin: 10px;
+  }
+img {
+  max-width: 100%;
+  width: 500px;
+  }
+#about {
+  text-align: left;
+  line-spacing: 1.5;
+  }
+#wishes {
+  text-align: left;
+  line-spacing: 1.5;
+  padding: 5px;
+}
+body::after {
+  content: "❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅ ❄ ❅";
+  position: fixed;
+  top: -50px;
+  left: 0;
+  width: 100%;
+  font-size: 25px;
+  color: white;
+  word-spacing: 25px;
+  pointer-events: none;
+  z-index: 9999;
+  animation: snow 8s linear infinite;
+}
+
+@keyframes snow {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(110vh);
+  }
+}
+.gallery-container {
+   padding: 40px 20px;
+  background-color: #df1453;
+  }
+.gallery-item {
+  margin-bottom: 10px;
+  }
+.gallery-item img {
+  border: 5px solid #1a2;
+  border-radius: 5px;
+}
